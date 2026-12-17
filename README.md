@@ -41,38 +41,38 @@ Construyo productos de punta a punta: modelo de datos, API, interfaz y despliegu
 
 ## ◆ proyectos
 
-El más completo es **MoneyMap**: un SaaS de finanzas personales con app móvil, web y API, cada uno en su propio repositorio.
+El más completo es **Cuadra**: un SaaS de finanzas personales con app móvil, web y API, cada uno en su propio repositorio.
 
 <div align="center">
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/Mau6987/moneymap-app">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=moneymap-app&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="moneymap-app"/>
+      <a href="https://github.com/Mau6987/cuadra-app">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=cuadra-app&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="cuadra-app"/>
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/Mau6987/moneymap-web">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=moneymap-web&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="moneymap-web"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/Mau6987/moneymap-back">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=moneymap-back&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="moneymap-back"/>
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/Mau6987/rutacheck">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=rutacheck&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="rutacheck"/>
+      <a href="https://github.com/Mau6987/cuadra-web">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=cuadra-web&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="cuadra-web"/>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/Mau6987/jenn-front">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=jenn-front&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="jenn-front"/>
+      <a href="https://github.com/Mau6987/cuadra-back">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=cuadra-back&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="cuadra-back"/>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Mau6987/visita360">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=visita360&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="visita360"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Mau6987/remate-front">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mau6987&repo=remate-front&bg_color=0B1730&border_color=1E3A8A&title_color=38BDF8&text_color=93A7C4&icon_color=22D3EE" alt="remate-front"/>
       </a>
     </td>
     <td align="center" width="50%">
@@ -98,11 +98,11 @@ El más completo es **MoneyMap**: un SaaS de finanzas personales con app móvil,
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| **[moneymap-app](https://github.com/Mau6987/moneymap-app)** | App iOS/Android/web de finanzas personales: gastos e ingresos en segundos, Safe to Spend, metas y presupuestos | Flutter, Riverpod, go_router, Firebase, Maestro |
-| **[moneymap-web](https://github.com/Mau6987/moneymap-web)** | Panel web del mismo producto, con cliente generado desde el contrato OpenAPI | Next.js, TypeScript, Tailwind, openapi-fetch, Vitest, Docker |
-| **[moneymap-back](https://github.com/Mau6987/moneymap-back)** | API con CQRS modular, RLS en PostgreSQL, jobs en segundo plano y registro por voz con IA propia | FastAPI, PostgreSQL, SQLAlchemy, Alembic, Celery, Redis |
-| **[rutacheck](https://github.com/Mau6987/rutacheck)** | Panel de supervisión de visitadores con GPS en vivo y alertas antifraude (caso de estudio; el código es privado) | React, TanStack Router/Query, Tailwind, Zod, Leaflet, NestJS, PostgreSQL |
-| **[jenn-front](https://github.com/Mau6987/jenn-front) + [jenn-back-reac](https://github.com/Mau6987/jenn-back-reac)** | Plataforma de gestión deportiva con roles, dashboards, gráficas, reportes PDF y notificaciones en tiempo real | Next.js, MUI, Chakra, Pusher, Express, Sequelize, PostgreSQL, JWT, Cloudinary |
+| **[cuadra-app](https://github.com/Mau6987/cuadra-app)** | App iOS/Android/web de finanzas personales: gastos e ingresos en segundos, Safe to Spend, metas y presupuestos | Flutter, Riverpod, go_router, Firebase, Maestro |
+| **[cuadra-web](https://github.com/Mau6987/cuadra-web)** | Panel web del mismo producto, con cliente generado desde el contrato OpenAPI | Next.js, TypeScript, Tailwind, openapi-fetch, Vitest, Docker |
+| **[cuadra-back](https://github.com/Mau6987/cuadra-back)** | API con CQRS modular, RLS en PostgreSQL, jobs en segundo plano y registro por voz con IA propia | FastAPI, PostgreSQL, SQLAlchemy, Alembic, Celery, Redis |
+| **[visita360](https://github.com/Mau6987/visita360)** | Panel de supervisión de visitadores con GPS en vivo y alertas antifraude (caso de estudio; el código es privado) | React, TanStack Router/Query, Tailwind, Zod, Leaflet, NestJS, PostgreSQL |
+| **[remate-front](https://github.com/Mau6987/remate-front) + [remate-back](https://github.com/Mau6987/remate-back)** | Plataforma de gestión deportiva con roles, dashboards, gráficas, reportes PDF y notificaciones en tiempo real | Next.js, MUI, Chakra, Pusher, Express, Sequelize, PostgreSQL, JWT, Cloudinary |
 | **[SISPINOS](https://github.com/Mau6987/SISPINOS)** | PWA de gestión que funciona offline, con gráficas y exportación de reportes | Next.js, Tailwind, Radix UI, Workbox, Chart.js |
 | **[frontendSistemaIntegrado](https://github.com/Mau6987/frontendSistemaIntegrado)** | SPA de sistema integrado con reportes y soporte instalable | React, Vite, MUI, Bootstrap, PWA, jsPDF |
 | **[tienda-militar-front](https://github.com/Mau6987/tienda-militar-front) + [back](https://github.com/Mau6987/tienda-militar-back)** | Sistema de inventario con autenticación y panel de métricas | Next.js, Tailwind, Express, Prisma, JWT |
@@ -123,7 +123,7 @@ El más completo es **MoneyMap**: un SaaS de finanzas personales con app móvil,
 
 Buena parte de mi trabajo vive en repositorios privados:
 
-- **RutaCheck** — panel de supervisión de visitadores farmacéuticos: KPIs, GPS en vivo, historial de rutas, turnos y alertas antifraude. **React, TanStack Router/Query, Tailwind, Leaflet, NestJS, PostgreSQL.** → [rutacheck](https://github.com/Mau6987/rutacheck) (caso de estudio)
+- **Visita360** — panel de supervisión de visitadores farmacéuticos: KPIs, GPS en vivo, historial de rutas, turnos y alertas antifraude. **React, TanStack Router/Query, Tailwind, Leaflet, NestJS, PostgreSQL.** → [visita360](https://github.com/Mau6987/visita360) (caso de estudio)
 - **Automatización de pedidos** para una cadena de farmacias: API **NestJS** que expone PostgREST sobre **PostgreSQL** y dispara webhooks a **n8n**, con JWT y Docker. → [pharmacy-orders-automation](https://github.com/Mau6987/pharmacy-orders-automation) (versión de portafolio)
 - Sistemas de inventario/ERP, apps de campo con geolocalización y dashboards operativos con **React Native, Prisma y GitHub Actions** — el más representativo es [tienda-militar-front](https://github.com/Mau6987/tienda-militar-front) + [tienda-militar-back](https://github.com/Mau6987/tienda-militar-back).
 
