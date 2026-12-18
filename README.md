@@ -12,7 +12,7 @@ Me encargo del producto completo: modelo de datos, API, interfaz web y móvil, y
 |---|---|---|---|
 | `01` | **Cuadra** · [app](https://github.com/Mau6987/cuadra-app) · [web](https://github.com/Mau6987/cuadra-web) · [api](https://github.com/Mau6987/cuadra-back) | Finanzas personales: registrar gastos en segundos, incluso por voz, y saber cuánto puedes gastar hoy. Producto propio. | Flutter · Next.js · FastAPI · PostgreSQL con RLS · Celery |
 | `02` | **Visita360** · [caso de estudio](https://github.com/Mau6987/visita360) | Supervisión de visitadores farmacéuticos con GPS en vivo, turnos y alertas antifraude. | React · TanStack · NestJS · Leaflet · PostgreSQL |
-| `03` | **Remate** · [front](https://github.com/Mau6987/remate-front) · [api](https://github.com/Mau6987/remate-back) · [en vivo](http://techvoleyunv.lat/) | Entrenamientos y rendimiento de una selección de voleibol, con avisos en tiempo real. | Next.js · Express · PostgreSQL · Pusher |
+| `03` | **Remate** · [front](https://github.com/Mau6987/remate-front) · [api](https://github.com/Mau6987/remate-back) · [en vivo](https://reac-voley-tech-jenn.vercel.app/) | Entrenamientos y rendimiento de una selección de voleibol, con avisos en tiempo real. | Next.js · Express · PostgreSQL · Pusher |
 | `04` | **Pedidos automáticos** · [repo](https://github.com/Mau6987/pharmacy-orders-automation) | Cada pedido de una cadena de farmacias dispara flujos en n8n, sin trabajo manual. | NestJS · PostgREST · PostgreSQL · n8n |
 | `05` | **Cobros sin conexión** · [repo](https://github.com/Mau6987/SISPINOS) · [en vivo](https://sispinos-wine.vercel.app/) | Deudas y pagos de una distribuidora de agua que se registran aunque no haya internet. | Next.js · PWA · Workbox |
 
